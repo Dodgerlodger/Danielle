@@ -1,0 +1,6 @@
+{
+  "name": "Apex Engine",
+  "description": "Interactive gas engine builder and vehicle repair learning platform with an AI teacher, offline Room storage, and real-time cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Apex Engine</string>
+    <string name="nav_builder">Builder</string>
+    <string name="nav_tutorials">Tutorials</string>
+    <string name="nav_teacher">AI Teacher</string>
+    <string name="nav_dashboard">Progress</string>
+    <string name="nav_settings">Customize</string>
+    <string name="ai_firebase_notice">AI Teacher is returning offline sample responses. Live Gemini AI requires enabling Firebase setup.</string>
+    <string name="notification_channel_name">Engine Study Reminders</string>
+    <string name="notification_channel_desc">Notifications for build milestones, repair tips, and learning streaks.</string>
+</resources>
